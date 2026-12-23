@@ -1,0 +1,80 @@
+<!doctype html><html lang="ur"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Komal weds Zahid</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Gulzar&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#2a1830;color:#5b2140;font-family:"Cormorant Garamond",serif;overflow-x:hidden}
+#petals{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}.petal{position:absolute;top:-40px;width:18px;height:24px;background:radial-gradient(circle at 35% 30%,#fff,#f7b8cf 55%,#d96b9b);border-radius:90% 0 90% 0;opacity:.85;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(115vh) translateX(70px) rotate(620deg)}}
+.page{position:relative;min-height:100svh;max-width:560px;margin:auto;overflow:hidden;background:linear-gradient(180deg,#f3e9ff,#ffeef6 55%,#fff7fa);padding:64px 28px;text-align:center;box-shadow:0 0 50px #0008}
+.floral{position:absolute;left:0;right:0;height:190px;pointer-events:none;z-index:1}
+.floral.top{top:0}.floral.bottom{bottom:0;transform:rotate(180deg)}
+.rose{position:absolute;border-radius:50%;background:radial-gradient(circle,#fff 0 8%,#f9c6d8 22%,#e77aa8 48%,#b83a72 72%,#8e2455);box-shadow:inset 0 0 0 7px #ffffff55,inset 0 0 22px #7c1747;animation:bloom 3.5s ease-in-out infinite alternate}
+@keyframes bloom{from{transform:scale(.94) rotate(-4deg)}to{transform:scale(1.06) rotate(5deg)}}
+.leaf{position:absolute;width:74px;height:34px;background:linear-gradient(135deg,#9dbb8d,#527a55);border-radius:100% 0;opacity:.8}
+.content{position:relative;z-index:3}.bismillah{font-family:Amiri;font-size:34px;color:#8e2455}.urdu{font-family:Gulzar;line-height:2.15;font-size:23px}
+h1{font-family:"Great Vibes";font-size:clamp(58px,15vw,88px);line-height:1.05;margin:18px 0;color:#7d1f52;text-shadow:0 3px 0 #fff}
+h2{font-family:"Great Vibes";font-size:58px;margin:8px;color:#8e2455}.small{letter-spacing:.28em;text-transform:uppercase;font-weight:700}
+.ribbon{width:min(430px,92%);margin:8px auto;filter:drop-shadow(0 10px 12px #8e245544);animation:sway 3s ease-in-out infinite alternate;transform-origin:top center}
+@keyframes sway{from{transform:rotate(-2deg)}to{transform:rotate(2deg)}}
+.card{background:#ffffffb8;border:2px solid #e8b7cb;border-radius:28px;padding:28px 20px;margin:26px auto;box-shadow:0 18px 40px #8e245522;backdrop-filter:blur(5px)}
+.reveal{opacity:0;transform:translateY(45px) scale(.97);transition:1s}.reveal.show{opacity:1;transform:none}
+.btn{display:inline-block;background:linear-gradient(135deg,#c94f86,#8e2455);color:white;border:0;border-radius:999px;padding:15px 30px;font:700 20px "Cormorant Garamond";text-decoration:none;box-shadow:0 10px 24px #8e245555;animation:pulse 1.8s infinite}
+@keyframes pulse{50%{transform:scale(1.05)}}
+#cover{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:linear-gradient(160deg,#d9c7ff,#f7c9dc);transition:1.2s;text-align:center;padding:24px}
+#cover.open{transform:translateY(-105%);opacity:.2}.envelope{width:min(420px,92vw);aspect-ratio:1.35;background:linear-gradient(145deg,#fff,#f4dbe8);border:3px solid #d98bb1;border-radius:24px;position:relative;box-shadow:0 30px 70px #5b214055;display:grid;place-items:center;overflow:hidden}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(155deg,transparent 49%,#e8a9c4 50%,transparent 51%),linear-gradient(-155deg,transparent 49%,#e8a9c4 50%,transparent 51%)}
+.seal{z-index:2;width:92px;height:92px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f2a6c4,#9c2b63);color:#fff;display:grid;place-items:center;font-family:"Great Vibes";font-size:34px;box-shadow:0 10px 25px #0004;animation:pulse 1.6s infinite}
+.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:7px;font-size:19px}.calendar b{color:#9c2b63}.heart{color:#c2185b;font-size:25px;animation:pulse 1s infinite}
+.scratch{height:150px;border-radius:24px;background:linear-gradient(135deg,#c94f86,#7d1f52);color:#fff;display:grid;place-items:center;font-size:30px;position:relative;overflow:hidden}
+.scratch:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,#fff9 48%,transparent 62%);transform:translateX(-120%);animation:shine 2.4s infinite}
+@keyframes shine{to{transform:translateX(120%)}}
+.rings{font-size:64px;animation:float 2.5s ease-in-out infinite alternate}@keyframes float{to{transform:translateY(-14px) rotate(4deg)}}
+@media(max-width:480px){.page{padding:58px 20px}.urdu{font-size:21px}}
+</style></head><body>
+<canvas id="sparkles" style="position:fixed;inset:0;z-index:49;pointer-events:none"></canvas><div id="petals"></div>
+<div id="cover"><div><div class="envelope"><div class="seal">K ♥ Z</div></div><h1>Komal weds Zahid</h1><p class="urdu">دعوت نامہ کھولنے کے لیے دبائیں</p><button class="btn" id="openBtn">Open Invitation</button></div></div>
+<audio id="music" src="music.mp3" loop preload="auto"></audio>
+
+<section class="page"><div class="floral top"></div><div class="floral bottom"></div><div class="content">
+<div class="bismillah">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+<p class="urdu">اللہ کے نام سے<br>جو بڑا مہربان، نہایت رحم والا ہے</p>
+<svg class="ribbon" viewBox="0 0 500 180"><path d="M70 20 C150 120 210 20 250 90 C290 20 350 120 430 20" fill="none" stroke="#b83a72" stroke-width="22" stroke-linecap="round"/><path d="M70 20 C150 120 210 20 250 90 C290 20 350 120 430 20" fill="none" stroke="#f3a9c6" stroke-width="7" stroke-dasharray="3 14"/><g fill="#c94f86" stroke="#8e2455" stroke-width="3"><path d="M250 90 L175 45 Q150 95 185 125 Z"/><path d="M250 90 L325 45 Q350 95 315 125 Z"/><circle cx="250" cy="90" r="20" fill="#8e2455"/></g><path d="M238 105 L215 170 L245 150 L262 172 L258 105" fill="#c94f86"/></svg>
+<p class="small">The Wedding Of</p><h1>Komal<br><span style="font-size:.55em">weds</span><br>Zahid</h1>
+<p class="urdu">آپ کی شرکت ہمارے لیے باعثِ خوشی ہوگی</p>
+<a class="btn" href="#date">Save the Date</a>
+</div></section>
+
+<section class="page" id="date"><div class="floral top"></div><div class="content reveal">
+<h2>Save the Date</h2><div class="rings">💍</div>
+<div class="card"><p class="urdu">تاریخ جلد بتائی جائے گی</p><p style="font-size:24px">Date will be announced soon</p>
+<div class="calendar"><b>S</b><b>M</b><b>T</b><b>W</b><b>T</b><b>F</b><b>S</b><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span class="heart">♥</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span></div></div>
+<p class="urdu">یا اللہ! اس جوڑے کو محبت، سکون<br>اور برکت عطا فرما۔ آمین</p>
+</div><div class="floral bottom"></div></section>
+
+<section class="page"><div class="floral top"></div><div class="content reveal">
+<h2>Mehndi</h2><p class="urdu">مہندی کی رسم</p><div style="font-size:76px">🌿✨</div>
+<div class="card"><p class="urdu">رنگ، خوشبو اور دعاؤں کی شام</p><p style="font-size:24px">Date &amp; time soon</p></div>
+<div class="scratch"><span class="urdu">خوشیوں کا آغاز</span></div>
+</div><div class="floral bottom"></div></section>
+
+<section class="page"><div class="floral top"></div><div class="content reveal">
+<h2>Baraat</h2><p class="urdu">بارات کی تقریب</p><div style="font-size:76px">👑✨</div>
+<div class="card"><p class="urdu">محبت کے نئے سفر کا آغاز</p><p style="font-size:24px">Date &amp; time soon</p></div>
+<p class="urdu">بارک اللہ لکما<br>وبارک علیکما وجمع بینکما فی خیر</p>
+<p style="font-size:22px">May Allah bless this union. Ameen.</p>
+<h2>Komal ♥ Zahid</h2>
+</div><div class="floral bottom"></div></section>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script><script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script><script>
+const cv=document.getElementById('sparkles'),ctx=cv.getContext('2d');let W,H,stars=[];
+function resize(){W=cv.width=innerWidth;H=cv.height=innerHeight;stars=Array.from({length:90},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.2+.5,s:Math.random()*.7+.2,p:Math.random()*6.28}))}
+resize();addEventListener('resize',resize);
+(function draw(t){ctx.clearRect(0,0,W,H);stars.forEach(a=>{a.y-=a.s;if(a.y<0)a.y=H;let o=.35+.65*Math.abs(Math.sin(t/700+a.p));ctx.beginPath();ctx.arc(a.x,a.y,a.r,0,6.28);ctx.fillStyle=`rgba(255,215,120,${o})`;ctx.shadowBlur=12;ctx.shadowColor='#ffd166';ctx.fill()});requestAnimationFrame(draw)})(0);
+if(window.gsap){gsap.registerPlugin(ScrollTrigger);gsap.utils.toArray('.card,.scratch,.ribbon').forEach((el,i)=>gsap.fromTo(el,{y:70,rotateX:18,scale:.94},{y:0,rotateX:0,scale:1,duration:1.2,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
+document.querySelectorAll('.page').forEach(p=>{p.addEventListener('pointermove',e=>{let r=p.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;gsap.to(p.querySelector('.content'),{rotateY:x*5,rotateX:-y*4,transformPerspective:900,duration:.6})})})}
+
+document.querySelectorAll('.floral').forEach(f=>{for(let i=0;i<16;i++){let r=document.createElement('i');r.className='rose';let s=34+Math.random()*74;r.style.cssText=`width:${s}px;height:${s}px;left:${Math.random()*96}%;top:${Math.random()*105-25}px;animation-delay:${Math.random()*2}s`;f.appendChild(r);let l=document.createElement('i');l.className='leaf';l.style.cssText=`left:${Math.random()*95}%;top:${Math.random()*100}px;transform:rotate(${Math.random()*160-80}deg)`;f.appendChild(l)}});
+for(let i=0;i<34;i++){let p=document.createElement('i');p.className='petal';p.style.left=Math.random()*100+'%';p.style.animationDuration=(6+Math.random()*7)+'s';p.style.animationDelay=(-Math.random()*10)+'s';petals.appendChild(p)}
+openBtn.onclick=()=>{cover.classList.add('open');music.play().catch(()=>{});setTimeout(()=>cover.remove(),1300)};
+let io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('show')),{threshold:.2});
+document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+</script></body></html>
